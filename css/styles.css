@@ -1,0 +1,52 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+
+img {
+
+    width: 100%;
+    max-width: 100%;
+}
+
+a {
+
+    text-decoration: none;
+    color: inherit;
+}
+
+.ejercicio-2 {
+    padding: 48px 0px;
+    background-color: aliceblue;
+
+}
+
+.ejercicio-2-block {
+    max-width: 920px;
+    padding: 16px 16px;
+    display: flex;
+    flex-flow: row wrap;
+    gap: 16px;
+    
+    margin: 0 auto;
+}
+
+.ejercicio-2-content {
+    flex: 1 1 250px;
+    display: flex;
+    flex-flow: column nowrap;
+    padding: 16px;
+    gap: 16px;
+    background-color: beige;
+}
+
+.ejercicio-2-text {
+    flex: 1 1 250;
+    padding: 16px;
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 16px;
+    
+}
